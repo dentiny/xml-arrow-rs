@@ -16,7 +16,7 @@ futures-util = { version = "0.3", default-features = false, features = ["std", "
 quick-xml = { version = "0.42", default-features = false, features = ["async-tokio"] }
 tokio-util = { version = "0.7", default-features = false, features = ["compat"] }
 thiserror = "2"
-opendal = { version = "0.59.5", default-features = false, features = ["services-fs"] }
+opendal = { version = "0.60.0", default-features = false, features = ["services-fs"] }
 futures-executor = "0.3"
 url = "2"
 tokio = { version = "1", features = ["fs", "macros", "rt"] }
